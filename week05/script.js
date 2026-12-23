@@ -4,7 +4,7 @@ console.log("เชื่อมไฟล์ JavaScript สำเร็จ");
 // ===== ขั้นตอนที่ 2: ตัวแปรข้อมูลส่วนตัว =====
 const fullName = "สกุลชัย โสประดิษฐ์"; // แก้เป็นชื่อจริงของตัวเอง
 const favoriteSubjects = ["HTML", "CSS", "JavaScript"];
-let yearsOfStudy = 1; // แก้เป็นชั้นปีของตัวเอง
+let yearsOfStudy = 2; // แก้เป็นชั้นปีของตัวเอง
 
 console.log(`ฉันชื่อ ${fullName} กำลังศึกษาปีที่ ${yearsOfStudy}`);
 
